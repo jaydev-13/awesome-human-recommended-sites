@@ -4,6 +4,14 @@
 
 This list tracks HackerTube-style sites, expert-recommendation sites and human-edited directories. Note that most entries draw on one community, Hacker News, so many are views of overlapping data rather than independent sources.
 
+> [!NOTE]
+> **Website Accessibility Notice**
+>
+> All websites listed in this repository are currently working and accessible. However, access to certain websites may be restricted or blocked in specific countries due to regional restrictions, government policies, or network-level filtering.
+>
+> If a website is inaccessible in your region, you can try accessing it through a **VPN** or **Private DNS**.
+>
+> Website inaccessibility in your region does not necessarily mean the website is down or discontinued.
 
 ## Contents
 
